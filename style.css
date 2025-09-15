@@ -523,9 +523,9 @@ margin-bottom: 140px;
 
 
 
-.mainsection{width:0px;}
+.mainsection{width:0px; margin-top:0;}
 
-.hero-section{width: 375px; background-color: rgb(150, 133, 133); margin-left: 0; height: 550px;}
+.hero-section{width: 375px; background-color: #3e2f1c; margin-left: 0; height: 550px;}
 .herodetails{width: 320px;}
 .tittle{display: ruby-text; margin-left: 50px; }
 
